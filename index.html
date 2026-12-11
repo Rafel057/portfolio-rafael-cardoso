@@ -1,32 +1,32 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rafael Pereira Cardoso — Portfólio &amp; Links | TI, Dev &amp; Dados/BI</title>
+  <title>Rafael Pereira Cardoso — Técnico em Informática</title>
   <meta
     name="description"
-    content="Portfólio e Link-in-Bio de Rafael Pereira Cardoso, estudante de Técnico em Informática na ETPC em busca de Estágio em TI (Desenvolvimento, Dados/BI e Suporte Técnico)."
+    content="Portfólio de Rafael Pereira Cardoso, estudante de Técnico em Informática na ETPC em Volta Redonda, RJ. Desenvolvimento web, Python e análise de dados."
   />
   <meta name="author" content="Rafael Pereira Cardoso" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Rafael Pereira Cardoso — Portfólio &amp; Links" />
+  <meta property="og:title" content="Rafael Pereira Cardoso — Portfólio" />
   <meta
     property="og:description"
-    content="Projetos em Desenvolvimento Web, Inteligência Artificial, Dados/BI e Back-end/Suporte TI."
+    content="Projetos em desenvolvimento web, Python e análise de dados. Estudante de Técnico em Informática na ETPC."
   />
   <meta property="og:url" content="https://rafel057.github.io/portfolio-rafael-cardoso/" />
 
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b1120'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f8fafc' font-family='sans-serif' font-weight='800' font-size='26'%3ERC%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111113'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAFAFA' font-family='Inter,system-ui,sans-serif' font-weight='600' font-size='24' letter-spacing='-0.5'%3ERC%3C/text%3E%3C/svg%3E"
   />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
 
@@ -34,7 +34,7 @@
     (function () {
       try {
         var saved = localStorage.getItem('rpc-theme');
-        if (saved === 'light' || saved === 'dark') {
+        if (saved === 'dark' || saved === 'light') {
           document.documentElement.setAttribute('data-theme', saved);
         }
       } catch (e) {}
@@ -44,968 +44,350 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- Ambient Mesh Background -->
-  <div class="bg-ambient" aria-hidden="true">
-    <div class="bg-orb bg-orb-1"></div>
-    <div class="bg-orb bg-orb-2"></div>
-    <div class="bg-orb bg-orb-3"></div>
-    <div class="bg-grid"></div>
-  </div>
-
-  <!-- Header -->
-  <header class="site-header" id="topo">
+  <header class="site-header" id="inicio">
     <div class="container header-inner">
-      <a href="#inicio" class="brand" aria-label="Rafael Pereira Cardoso - Início">
-        <span class="brand-mark" aria-hidden="true">RC</span>
-        <span class="brand-text">
-          <strong>Rafael Cardoso</strong>
-          <small>TI · Dev · Dados/BI</small>
-        </span>
-      </a>
+      <a class="site-brand" href="#inicio">Rafael Cardoso</a>
 
-      <nav class="desktop-nav" aria-label="Navegação principal">
-        <a href="#links">Links</a>
+      <nav class="site-nav" aria-label="Navegação principal">
         <a href="#projetos">Projetos</a>
-        <a href="#habilidades">Habilidades</a>
         <a href="#sobre">Sobre</a>
         <a href="#contato">Contato</a>
-      </nav>
-
-      <div class="header-actions">
         <button
           type="button"
-          class="icon-btn theme-toggle"
+          class="theme-toggle"
           id="theme-toggle"
-          aria-label="Alternar tema claro e escuro"
+          aria-label="Alternar para tema escuro"
           aria-pressed="false"
-          title="Alternar tema"
         >
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2"></path>
-            <path d="M12 20v2"></path>
-            <path d="m4.93 4.93 1.41 1.41"></path>
-            <path d="m17.66 17.66 1.41 1.41"></path>
-            <path d="M2 12h2"></path>
-            <path d="M20 12h2"></path>
-            <path d="m6.34 17.66-1.41 1.41"></path>
-            <path d="m19.07 4.93-1.41 1.41"></path>
+          <svg
+            class="icon-moon"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
           </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          <svg
+            class="icon-sun"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
           </svg>
         </button>
-
-        <a href="#contato" class="btn btn-primary btn-sm header-cta">Falar comigo</a>
-
-        <button
-          type="button"
-          class="icon-btn menu-toggle"
-          id="menu-toggle"
-          aria-label="Abrir menu de navegação"
-          aria-expanded="false"
-          aria-controls="mobile-menu"
-        >
-          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="4" x2="20" y1="6" y2="6"></line>
-            <line x1="4" x2="20" y1="12" y2="12"></line>
-            <line x1="4" x2="20" y1="18" y2="18"></line>
-          </svg>
-          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M18 6 6 18"></path>
-            <path d="m6 6 12 12"></path>
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Menu -->
-    <div class="mobile-menu" id="mobile-menu" hidden>
-      <nav class="container mobile-nav" aria-label="Navegação mobile">
-        <a href="#inicio" class="mobile-nav-link">Início</a>
-        <a href="#links" class="mobile-nav-link">Links Rápidos</a>
-        <a href="#projetos" class="mobile-nav-link">Projetos</a>
-        <a href="#habilidades" class="mobile-nav-link">Habilidades</a>
-        <a href="#sobre" class="mobile-nav-link">Sobre &amp; Formação</a>
-        <a href="#contato" class="mobile-nav-link">Contato</a>
-        <div class="mobile-nav-actions">
-          <button type="button" class="btn btn-secondary btn-full copy-email-trigger" data-email="rafel.p1515@gmail.com">
-            Copiar E-mail
-          </button>
-          <a href="https://www.linkedin.com/in/rafael-pereira-cardoso/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
-            LinkedIn
-          </a>
-        </div>
       </nav>
     </div>
   </header>
 
-  <main id="conteudo-principal">
-    <!-- Hero Section -->
-    <section class="hero section" id="inicio">
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <div class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Disponível para Estágio em TI</span>
-          </div>
-
-          <h1 class="hero-title">
-            Olá, eu sou <span class="gradient-text">Rafael Pereira Cardoso</span>.
-          </h1>
-
-          <p class="hero-subtitle">
-            Estudante de <strong>Técnico em Informática (ETPC)</strong> construindo soluções práticas em
-            <strong>Desenvolvimento Web</strong>, <strong>Dados/BI</strong> e <strong>Suporte Técnico</strong>.
-          </p>
-
-          <p class="hero-description">
-            Uno código limpo, análise orientada a indicadores e visão de atendimento/SLA para transformar demandas operacionais em aplicações modernas, rápidas e fáceis de usar.
-          </p>
-
-          <div class="hero-cta-group">
-            <a href="#projetos" class="btn btn-primary">
-              <span>Explorar Projetos</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14"></path>
-                <path d="m12 5 7 7-7 7"></path>
-              </svg>
-            </a>
-
-            <button
-              type="button"
-              class="btn btn-secondary copy-email-trigger"
-              data-email="rafel.p1515@gmail.com"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
-                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
-              </svg>
-              <span>Copiar E-mail</span>
-            </button>
-          </div>
-
-          <div class="hero-highlights">
-            <div class="highlight-item">
-              <span class="highlight-value">4+</span>
-              <span class="highlight-label">Projetos em produção</span>
-            </div>
-            <div class="highlight-divider" aria-hidden="true"></div>
-            <div class="highlight-item">
-              <span class="highlight-value">ETPC</span>
-              <span class="highlight-label">Técnico em Informática</span>
-            </div>
-            <div class="highlight-divider" aria-hidden="true"></div>
-            <div class="highlight-item">
-              <span class="highlight-value">3 frentes</span>
-              <span class="highlight-label">Dev · BI · Suporte TI</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Hero Visual Card -->
-        <aside class="hero-card-wrap reveal" aria-label="Cartão de perfil rápido">
-          <div class="profile-card glass-card">
-            <div class="profile-card-top">
-              <div class="avatar-badge" aria-hidden="true">
-                <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <defs>
-                    <linearGradient id="avatarGrad" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
-                      <stop stop-color="#38BDF8" />
-                      <stop offset="0.55" stop-color="#6366F1" />
-                      <stop offset="1" stop-color="#10B981" />
-                    </linearGradient>
-                  </defs>
-                  <rect width="80" height="80" rx="22" fill="url(#avatarGrad)" fill-opacity="0.16" />
-                  <rect x="1.5" y="1.5" width="77" height="77" rx="20.5" stroke="url(#avatarGrad)" stroke-width="2" />
-                  <path d="M26 30L16 40L26 50" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M54 30L64 40L54 50" stroke="#818CF8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M44 24L36 56" stroke="#34D399" stroke-width="3.2" stroke-linecap="round" />
-                </svg>
-              </div>
-              <div class="profile-meta">
-                <h2>Rafael Pereira Cardoso</h2>
-                <p class="mono">@Rafel057</p>
-                <span class="role-badge">Estágio em TI · Dev / Dados / Suporte</span>
-              </div>
-            </div>
-
-            <div class="terminal-window" role="region" aria-label="Resumo técnico em formato JSON">
-              <div class="terminal-bar" aria-hidden="true">
-                <span class="dot dot-red"></span>
-                <span class="dot dot-yellow"></span>
-                <span class="dot dot-green"></span>
-                <span class="terminal-title mono">perfil.json</span>
-              </div>
-              <pre class="terminal-code mono"><code><span class="tok-brace">{</span>
-  <span class="tok-key">"formacao"</span>: <span class="tok-str">"Técnico em Informática - ETPC"</span>,
-  <span class="tok-key">"objetivo"</span>: <span class="tok-str">"Estágio em TI"</span>,
-  <span class="tok-key">"areas"</span>: [<span class="tok-str">"Dev"</span>, <span class="tok-str">"Dados/BI"</span>, <span class="tok-str">"Suporte"</span>],
-  <span class="tok-key">"stack"</span>: [<span class="tok-str">"Python"</span>, <span class="tok-str">"JS"</span>, <span class="tok-str">"SQL"</span>, <span class="tok-str">"Power BI"</span>],
-  <span class="tok-key">"disponivel"</span>: <span class="tok-bool">true</span>
-<span class="tok-brace">}</span></code></pre>
-            </div>
-
-            <div class="profile-card-footer">
-              <a href="https://github.com/Rafel057" target="_blank" rel="noopener noreferrer" class="mini-social">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
-                </svg>
-                <span>GitHub</span>
-              </a>
-              <a href="https://www.linkedin.com/in/rafael-pereira-cardoso/" target="_blank" rel="noopener noreferrer" class="mini-social">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
-                </svg>
-                <span>LinkedIn</span>
-              </a>
-              <button type="button" class="mini-social copy-email-trigger" data-email="rafel.p1515@gmail.com">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                </svg>
-                <span>E-mail</span>
-              </button>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Link-in-Bio Quick Actions -->
-    <section class="section" id="links">
+  <main id="conteudo">
+    <section class="hero">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow mono">// LINK-IN-BIO</span>
-          <h2 class="section-title">Acesso rápido aos meus canais</h2>
-          <p class="section-subtitle">
-            Tudo o que recrutadores, times técnicos e parceiros precisam em um só clique.
-          </p>
-        </div>
+        <h1>Rafael Pereira Cardoso</h1>
+        <p class="hero-subtitle">Técnico em Informática na ETPC · Volta Redonda, RJ</p>
+        <p class="hero-intro">
+          Estudante de Técnico em Informática na Escola Técnica Pandiá Calógeras. Desenvolvo
+          interfaces web, scripts e APIs em Python e painéis de análise de dados. Atualmente em
+          busca de estágio em TI (desenvolvimento, dados ou suporte).
+        </p>
 
-        <div class="bio-grid">
+        <div class="inline-links" aria-label="Links principais">
           <a
+            class="action-link"
             href="https://github.com/Rafel057"
             target="_blank"
             rel="noopener noreferrer"
-            class="bio-card glass-card reveal"
           >
-            <div class="bio-icon bio-icon-sky" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
-              </svg>
-            </div>
-            <div class="bio-body">
-              <div class="bio-top">
-                <h3>GitHub</h3>
-                <span class="mono bio-handle">@Rafel057</span>
-              </div>
-              <p>Código-fonte, commits recentes, projetos web, APIs em Python e dashboards.</p>
-            </div>
-            <span class="bio-arrow" aria-hidden="true">↗</span>
+            GitHub <span aria-hidden="true">↗</span>
           </a>
-
           <a
+            class="action-link"
             href="https://www.linkedin.com/in/rafael-pereira-cardoso/"
             target="_blank"
             rel="noopener noreferrer"
-            class="bio-card glass-card reveal"
           >
-            <div class="bio-icon bio-icon-indigo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
-              </svg>
-            </div>
-            <div class="bio-body">
-              <div class="bio-top">
-                <h3>LinkedIn</h3>
-                <span class="mono bio-handle">/in/rafael-pereira-cardoso</span>
-              </div>
-              <p>Perfil profissional, formação na ETPC, certificações e conexões na área de TI.</p>
-            </div>
-            <span class="bio-arrow" aria-hidden="true">↗</span>
+            LinkedIn <span aria-hidden="true">↗</span>
           </a>
-
           <button
             type="button"
-            class="bio-card glass-card bio-card-btn copy-email-trigger reveal"
-            data-email="rafel.p1515@gmail.com"
+            class="action-link action-copy"
+            data-copy-email="rafel.p1515@gmail.com"
+            title="Copiar endereço de e-mail"
           >
-            <div class="bio-icon bio-icon-emerald" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-            </div>
-            <div class="bio-body">
-              <div class="bio-top">
-                <h3>E-mail Direto</h3>
-                <span class="mono bio-handle">rafel.p1515@gmail.com</span>
-              </div>
-              <p>Clique para copiar meu endereço de e-mail para oportunidades de estágio e contato.</p>
-            </div>
-            <span class="bio-arrow" aria-hidden="true">⧉</span>
+            rafel.p1515@gmail.com
           </button>
-
-          <a href="#projetos" class="bio-card glass-card reveal">
-            <div class="bio-icon bio-icon-amber" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect width="7" height="7" x="3" y="3" rx="1"></rect>
-                <rect width="7" height="7" x="14" y="3" rx="1"></rect>
-                <rect width="7" height="7" x="14" y="14" rx="1"></rect>
-                <rect width="7" height="7" x="3" y="14" rx="1"></rect>
-              </svg>
-            </div>
-            <div class="bio-body">
-              <div class="bio-top">
-                <h3>Vitrine de Projetos</h3>
-                <span class="mono bio-handle">4 demos ao vivo</span>
-              </div>
-              <p>Explore aplicações publicadas de IA, Dados/BI, Back-end/Suporte TI e Web/UI.</p>
-            </div>
-            <span class="bio-arrow" aria-hidden="true">↓</span>
-          </a>
         </div>
       </div>
     </section>
 
-    <!-- Projects Portfolio Section -->
-    <section class="section" id="projetos">
+    <section class="section" id="projetos" aria-labelledby="projetos-titulo">
       <div class="container">
-        <div class="section-head section-head-row reveal">
-          <div>
-            <span class="section-eyebrow mono">// PORTFÓLIO SELECIONADO</span>
-            <h2 class="section-title">Projetos em destaque</h2>
-            <p class="section-subtitle">
-              Filtre por área para ver soluções práticas em desenvolvimento, inteligência artificial, BI e suporte de TI.
-            </p>
+        <div class="section-header">
+          <div class="section-title-group">
+            <h2 id="projetos-titulo">Projetos</h2>
+            <span class="section-count" id="projects-count" aria-live="polite">4 projetos</span>
           </div>
 
-          <div class="filter-bar" role="tablist" aria-label="Filtrar projetos por categoria">
-            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">
-              Todos <span class="filter-count" data-count-for="all">4</span>
+          <div class="filter-bar" role="group" aria-label="Filtrar projetos por área">
+            <button type="button" class="filter-btn is-active" data-filter="todos" aria-pressed="true">
+              Todos
             </button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web-ui">
-              Web/UI <span class="filter-count" data-count-for="web-ui">3</span>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
+              Web
             </button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ia">
-              IA <span class="filter-count" data-count-for="ia">1</span>
+            <button type="button" class="filter-btn" data-filter="python" aria-pressed="false">
+              Python
             </button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="dados-bi">
-              Dados/BI <span class="filter-count" data-count-for="dados-bi">1</span>
-            </button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="backend-ti">
-              Back-end/TI <span class="filter-count" data-count-for="backend-ti">1</span>
+            <button type="button" class="filter-btn" data-filter="dados" aria-pressed="false">
+              Dados
             </button>
           </div>
         </div>
 
-        <p class="sr-only" id="projects-status" aria-live="polite">Mostrando 4 projetos.</p>
-
-        <div class="projects-grid" id="projects-grid">
-          <!-- Project 1: Currículo Match IA -->
-          <article class="project-card glass-card reveal" data-categories="ia web-ui">
-            <div class="project-preview preview-ia" aria-hidden="true">
-              <svg viewBox="0 0 480 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
-                <defs>
-                  <linearGradient id="iaBg" x1="0" y1="0" x2="480" y2="250" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#1E1B4B" />
-                    <stop offset="1" stop-color="#0F172A" />
-                  </linearGradient>
-                  <linearGradient id="iaRing" x1="120" y1="60" x2="210" y2="180" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#38BDF8" />
-                    <stop offset="1" stop-color="#A855F7" />
-                  </linearGradient>
-                </defs>
-                <rect width="480" height="250" fill="url(#iaBg)" />
-                <circle cx="400" cy="40" r="90" fill="#8B5CF6" fill-opacity="0.18" />
-                <circle cx="90" cy="215" r="80" fill="#38BDF8" fill-opacity="0.14" />
-                <!-- Window frame -->
-                <rect x="28" y="24" width="424" height="202" rx="14" fill="#0B1120" fill-opacity="0.88" stroke="#334155" stroke-width="1.2" />
-                <circle cx="48" cy="42" r="4" fill="#F87171" />
-                <circle cx="62" cy="42" r="4" fill="#FBBF24" />
-                <circle cx="76" cy="42" r="4" fill="#34D399" />
-                <rect x="110" y="37" width="130" height="10" rx="5" fill="#1E293B" />
-                <!-- Match Gauge -->
-                <circle cx="122" cy="134" r="46" stroke="#1E293B" stroke-width="10" />
-                <circle cx="122" cy="134" r="46" stroke="url(#iaRing)" stroke-width="10" stroke-linecap="round" stroke-dasharray="245 289" transform="rotate(-90 122 134)" />
-                <text x="122" y="132" text-anchor="middle" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22">92%</text>
-                <text x="122" y="150" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">MATCH IA</text>
-                <!-- Right Insights -->
-                <rect x="200" y="76" width="224" height="32" rx="8" fill="#1E293B" fill-opacity="0.85" />
-                <circle cx="218" cy="92" r="5" fill="#34D399" />
-                <rect x="232" y="88" width="128" height="8" rx="4" fill="#CBD5E1" />
-                <rect x="200" y="118" width="224" height="32" rx="8" fill="#1E293B" fill-opacity="0.85" />
-                <circle cx="218" cy="134" r="5" fill="#38BDF8" />
-                <rect x="232" y="130" width="154" height="8" rx="4" fill="#94A3B8" />
-                <rect x="200" y="160" width="224" height="44" rx="8" fill="#312E81" fill-opacity="0.45" stroke="#6366F1" stroke-opacity="0.45" />
-                <text x="216" y="179" fill="#C4B5FD" font-family="JetBrains Mono, monospace" font-size="10">✦ Gemini API Insight</text>
-                <rect x="216" y="188" width="175" height="6" rx="3" fill="#E0E7FF" fill-opacity="0.7" />
-              </svg>
-              <span class="project-badge">IA · Web/UI</span>
-            </div>
-
-            <div class="project-body">
-              <div class="project-header">
-                <h3>Currículo Match IA</h3>
-              </div>
-              <p class="project-desc">
-                Aplicação web inteligente integrada à Gemini API que compara currículos com descrições de vagas, calcula compatibilidade e sugere ajustes estratégicos de palavras-chave.
-              </p>
-              <ul class="tag-list mono" aria-label="Tecnologias utilizadas">
-                <li>JavaScript</li>
-                <li>IA</li>
-                <li>Gemini API</li>
-              </ul>
-              <div class="project-actions">
-                <a
-                  href="https://rafel057.github.io/curriculo-match-ia/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-primary btn-sm"
-                >
-                  <span>Demo ao Vivo</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" x2="21" y1="14" y2="3"></line>
-                  </svg>
-                </a>
-                <a
-                  href="https://github.com/Rafel057/curriculo-match-ia"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-ghost btn-sm"
-                >
-                  <span>Código</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="16 18 22 12 16 6"></polyline>
-                    <polyline points="8 6 2 12 8 18"></polyline>
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2: Finanças BI Dashboard -->
-          <article class="project-card glass-card reveal" data-categories="dados-bi web-ui">
-            <div class="project-preview preview-bi" aria-hidden="true">
-              <svg viewBox="0 0 480 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
-                <defs>
-                  <linearGradient id="biBg" x1="0" y1="0" x2="480" y2="250" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#042F2E" />
-                    <stop offset="1" stop-color="#0F172A" />
-                  </linearGradient>
-                  <linearGradient id="biArea" x1="0" y1="120" x2="0" y2="210" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#10B981" stop-opacity="0.45" />
-                    <stop offset="1" stop-color="#10B981" stop-opacity="0" />
-                  </linearGradient>
-                </defs>
-                <rect width="480" height="250" fill="url(#biBg)" />
-                <circle cx="420" cy="210" r="95" fill="#10B981" fill-opacity="0.16" />
-                <rect x="28" y="24" width="424" height="202" rx="14" fill="#0B1120" fill-opacity="0.9" stroke="#334155" stroke-width="1.2" />
-                <!-- KPI Cards -->
-                <rect x="46" y="42" width="118" height="52" rx="9" fill="#111C31" stroke="#1E293B" />
-                <text x="58" y="60" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">RECEITA</text>
-                <text x="58" y="81" fill="#34D399" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">+24,8%</text>
-
-                <rect x="181" y="42" width="118" height="52" rx="9" fill="#111C31" stroke="#1E293B" />
-                <text x="193" y="60" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">DESPESAS</text>
-                <text x="193" y="81" fill="#38BDF8" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">CSV Sync</text>
-
-                <rect x="316" y="42" width="118" height="52" rx="9" fill="#111C31" stroke="#1E293B" />
-                <text x="328" y="60" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">MARGEM</text>
-                <text x="328" y="81" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">38,4%</text>
-
-                <!-- Chart Area -->
-                <rect x="46" y="108" width="248" height="102" rx="10" fill="#111C31" stroke="#1E293B" />
-                <path d="M62 188 L102 168 L142 174 L182 142 L222 148 L274 122 L274 198 L62 198 Z" fill="url(#biArea)" />
-                <path d="M62 188 L102 168 L142 174 L182 142 L222 148 L274 122" stroke="#34D399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-                <circle cx="182" cy="142" r="4" fill="#F8FAFC" stroke="#10B981" stroke-width="2" />
-                <circle cx="274" cy="122" r="4" fill="#F8FAFC" stroke="#10B981" stroke-width="2" />
-
-                <!-- Mini Bar Chart -->
-                <rect x="308" y="108" width="126" height="102" rx="10" fill="#111C31" stroke="#1E293B" />
-                <rect x="324" y="164" width="16" height="32" rx="4" fill="#1E293B" />
-                <rect x="348" y="148" width="16" height="48" rx="4" fill="#38BDF8" />
-                <rect x="372" y="134" width="16" height="62" rx="4" fill="#10B981" />
-                <rect x="396" y="152" width="16" height="44" rx="4" fill="#6366F1" />
-              </svg>
-              <span class="project-badge">Dados/BI · Web/UI</span>
-            </div>
-
-            <div class="project-body">
-              <div class="project-header">
-                <h3>Finanças BI Dashboard</h3>
-              </div>
-              <p class="project-desc">
-                Painel analítico interativo para acompanhamento financeiro e indicadores de Business Intelligence, com gráficos dinâmicos em Chart.js, leitura de arquivos CSV e apoio de scripts Python.
-              </p>
-              <ul class="tag-list mono" aria-label="Tecnologias utilizadas">
-                <li>JavaScript</li>
-                <li>Chart.js</li>
-                <li>Python</li>
-                <li>CSV/BI</li>
-              </ul>
-              <div class="project-actions">
-                <a
-                  href="https://rafel057.github.io/financas-bi-dashboard/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-primary btn-sm"
-                >
-                  <span>Demo ao Vivo</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" x2="21" y1="14" y2="3"></line>
-                  </svg>
-                </a>
-                <a
-                  href="https://github.com/Rafel057/financas-bi-dashboard"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-ghost btn-sm"
-                >
-                  <span>Código</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="16 18 22 12 16 6"></polyline>
-                    <polyline points="8 6 2 12 8 18"></polyline>
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3: HelpDesk & Agendamentos API -->
-          <article class="project-card glass-card reveal" data-categories="backend-ti">
-            <div class="project-preview preview-backend" aria-hidden="true">
-              <svg viewBox="0 0 480 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
-                <defs>
-                  <linearGradient id="beBg" x1="0" y1="0" x2="480" y2="250" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#172554" />
-                    <stop offset="1" stop-color="#0F172A" />
-                  </linearGradient>
-                </defs>
-                <rect width="480" height="250" fill="url(#beBg)" />
-                <circle cx="80" cy="40" r="85" fill="#38BDF8" fill-opacity="0.16" />
-                <rect x="28" y="24" width="424" height="202" rx="14" fill="#0B1120" fill-opacity="0.92" stroke="#334155" stroke-width="1.2" />
-                <!-- API Header -->
-                <rect x="46" y="42" width="388" height="32" rx="8" fill="#111C31" />
-                <rect x="56" y="50" width="46" height="16" rx="4" fill="#10B981" fill-opacity="0.2" />
-                <text x="64" y="61" fill="#34D399" font-family="JetBrains Mono, monospace" font-weight="600" font-size="9">POST</text>
-                <text x="112" y="61" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="10">/api/v1/chamados · 201 Created</text>
-                <!-- Ticket Rows -->
-                <rect x="46" y="88" width="388" height="36" rx="8" fill="#111C31" stroke="#1E293B" />
-                <rect x="58" y="100" width="52" height="12" rx="4" fill="#F59E0B" fill-opacity="0.22" />
-                <text x="65" y="109" fill="#FBBF24" font-family="JetBrains Mono, monospace" font-size="8">SLA 2h</text>
-                <text x="122" y="110" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">#1042 · VPN e acesso corporativo</text>
-                <circle cx="416" cy="106" r="5" fill="#34D399" />
-
-                <rect x="46" y="132" width="388" height="36" rx="8" fill="#111C31" stroke="#1E293B" />
-                <rect x="58" y="144" width="52" height="12" rx="4" fill="#38BDF8" fill-opacity="0.22" />
-                <text x="64" y="153" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="8">SQLite</text>
-                <text x="122" y="154" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">#1043 · Agendamento manutenção</text>
-                <circle cx="416" cy="150" r="5" fill="#38BDF8" />
-
-                <rect x="46" y="176" width="388" height="34" rx="8" fill="#1E293B" fill-opacity="0.55" />
-                <text x="60" y="197" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">status: OK · fila_ativa: 12 · sla_cumprido: 98.4%</text>
-              </svg>
-              <span class="project-badge">Back-end/TI</span>
-            </div>
-
-            <div class="project-body">
-              <div class="project-header">
-                <h3>HelpDesk &amp; Agendamentos API</h3>
-              </div>
-              <p class="project-desc">
-                API REST e painel de gestão desenvolvidos em Python e SQLite para abertura de chamados de suporte de TI, controle de prioridades, monitoramento de SLA e agendamentos.
-              </p>
-              <ul class="tag-list mono" aria-label="Tecnologias utilizadas">
-                <li>Python</li>
-                <li>SQLite</li>
-                <li>REST API</li>
-                <li>Suporte TI</li>
-              </ul>
-              <div class="project-actions">
+        <ul class="project-list" id="project-list">
+          <li class="project-card" data-categories="python">
+            <div class="project-head">
+              <h3>HelpDesk &amp; Agendamentos API</h3>
+              <div class="project-links">
                 <a
                   href="https://rafel057.github.io/helpdesk-agendamentos-api/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="btn btn-primary btn-sm"
                 >
-                  <span>Demo ao Vivo</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" x2="21" y1="14" y2="3"></line>
-                  </svg>
+                  Abrir site <span aria-hidden="true">↗</span>
                 </a>
                 <a
                   href="https://github.com/Rafel057/helpdesk-agendamentos-api"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="btn btn-ghost btn-sm"
                 >
-                  <span>Código</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="16 18 22 12 16 6"></polyline>
-                    <polyline points="8 6 2 12 8 18"></polyline>
-                  </svg>
+                  Código <span aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>
-          </article>
+            <p class="project-desc">
+              API REST em Python e SQLite para abertura de chamados técnicos e controle de
+              agendamentos, com interface web para consulta e atualização de status.
+            </p>
+            <ul class="tag-list" aria-label="Tecnologias utilizadas">
+              <li>Python</li>
+              <li>SQLite</li>
+              <li>REST API</li>
+              <li>JavaScript</li>
+            </ul>
+          </li>
 
-          <!-- Project 4: PulseTech Landing Page -->
-          <article class="project-card glass-card reveal" data-categories="web-ui">
-            <div class="project-preview preview-ui" aria-hidden="true">
-              <svg viewBox="0 0 480 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
-                <defs>
-                  <linearGradient id="uiBg" x1="0" y1="0" x2="480" y2="250" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#0C4A6E" />
-                    <stop offset="1" stop-color="#1E1B4B" />
-                  </linearGradient>
-                  <linearGradient id="uiBtn" x1="56" y1="150" x2="170" y2="180" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#38BDF8" />
-                    <stop offset="1" stop-color="#6366F1" />
-                  </linearGradient>
-                </defs>
-                <rect width="480" height="250" fill="url(#uiBg)" />
-                <circle cx="385" cy="115" r="95" fill="#38BDF8" fill-opacity="0.18" />
-                <rect x="28" y="24" width="424" height="202" rx="14" fill="#0B1120" fill-opacity="0.9" stroke="#334155" stroke-width="1.2" />
-                <!-- Navbar -->
-                <rect x="48" y="42" width="54" height="10" rx="5" fill="#38BDF8" />
-                <rect x="270" y="44" width="38" height="6" rx="3" fill="#64748B" />
-                <rect x="320" y="44" width="38" height="6" rx="3" fill="#64748B" />
-                <rect x="372" y="39" width="60" height="16" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.6" />
-                <!-- Hero Left -->
-                <rect x="48" y="78" width="96" height="14" rx="7" fill="#38BDF8" fill-opacity="0.2" />
-                <rect x="48" y="102" width="194" height="14" rx="4" fill="#F8FAFC" />
-                <rect x="48" y="122" width="154" height="14" rx="4" fill="#94A3B8" />
-                <rect x="48" y="150" width="108" height="30" rx="9" fill="url(#uiBtn)" />
-                <rect x="166" y="150" width="76" height="30" rx="9" fill="#1E293B" stroke="#334155" />
-                <!-- Hero Right Card -->
-                <rect x="272" y="76" width="160" height="128" rx="12" fill="#111C31" stroke="#334155" />
-                <rect x="288" y="92" width="128" height="54" rx="8" fill="url(#uiBtn)" fill-opacity="0.24" />
-                <path d="M302 132 L326 112 L348 124 L378 100 L402 114" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
-                <rect x="288" y="158" width="84" height="8" rx="4" fill="#E2E8F0" />
-                <rect x="288" y="174" width="114" height="7" rx="3.5" fill="#64748B" />
-              </svg>
-              <span class="project-badge">Web/UI</span>
-            </div>
-
-            <div class="project-body">
-              <div class="project-header">
-                <h3>PulseTech Landing Page</h3>
+          <li class="project-card" data-categories="dados python">
+            <div class="project-head">
+              <h3>Finanças BI</h3>
+              <div class="project-links">
+                <a
+                  href="https://rafel057.github.io/financas-bi-dashboard/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Abrir site <span aria-hidden="true">↗</span>
+                </a>
+                <a
+                  href="https://github.com/Rafel057/financas-bi-dashboard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Código <span aria-hidden="true">↗</span>
+                </a>
               </div>
-              <p class="project-desc">
-                Landing page moderna de alta conversão desenvolvida com foco em UI/UX, responsividade mobile-first, microinterações suaves e estrutura HTML5/CSS3 otimizada.
-              </p>
-              <ul class="tag-list mono" aria-label="Tecnologias utilizadas">
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>JavaScript</li>
-                <li>UI/UX</li>
-              </ul>
-              <div class="project-actions">
+            </div>
+            <p class="project-desc">
+              Painel para importação e leitura de arquivos CSV financeiros, com consolidação de
+              receitas e despesas, filtros por período e gráficos interativos.
+            </p>
+            <ul class="tag-list" aria-label="Tecnologias utilizadas">
+              <li>JavaScript</li>
+              <li>Chart.js</li>
+              <li>Python</li>
+              <li>CSV</li>
+            </ul>
+          </li>
+
+          <li class="project-card" data-categories="web">
+            <div class="project-head">
+              <h3>Currículo Match</h3>
+              <div class="project-links">
+                <a
+                  href="https://rafel057.github.io/curriculo-match-ia/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Abrir site <span aria-hidden="true">↗</span>
+                </a>
+                <a
+                  href="https://github.com/Rafel057/curriculo-match-ia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Código <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              Aplicação web que compara o texto de um currículo com os requisitos de uma vaga,
+              indicando termos correspondentes e pontos que podem ser revisados.
+            </p>
+            <ul class="tag-list" aria-label="Tecnologias utilizadas">
+              <li>JavaScript</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+            </ul>
+          </li>
+
+          <li class="project-card" data-categories="web">
+            <div class="project-head">
+              <h3>PulseTech Landing</h3>
+              <div class="project-links">
                 <a
                   href="https://rafel057.github.io/pulse-tech-landing/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="btn btn-primary btn-sm"
                 >
-                  <span>Demo ao Vivo</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" x2="21" y1="14" y2="3"></line>
-                  </svg>
+                  Abrir site <span aria-hidden="true">↗</span>
                 </a>
                 <a
                   href="https://github.com/Rafel057/pulse-tech-landing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="btn btn-ghost btn-sm"
                 >
-                  <span>Código</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="16 18 22 12 16 6"></polyline>
-                    <polyline points="8 6 2 12 8 18"></polyline>
-                  </svg>
+                  Código <span aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section" id="habilidades">
-      <div class="container">
-        <div class="section-head section-head-row reveal">
-          <div>
-            <span class="section-eyebrow mono">// STACK &amp; COMPETÊNCIAS</span>
-            <h2 class="section-title">Habilidades técnicas</h2>
-            <p class="section-subtitle">
-              Ferramentas que utilizo no dia a dia para desenvolver sistemas, analisar dados e sustentar operações de TI.
+            <p class="project-desc">
+              Página institucional responsiva construída com HTML, CSS e JavaScript puros,
+              priorizando estrutura semântica, contraste e desempenho no carregamento.
             </p>
-          </div>
-
-          <div class="skill-tabs" role="tablist" aria-label="Filtrar habilidades por frente">
-            <button type="button" class="skill-tab is-active" role="tab" aria-selected="true" data-skill-filter="all">Todas</button>
-            <button type="button" class="skill-tab" role="tab" aria-selected="false" data-skill-filter="dev">Desenvolvimento</button>
-            <button type="button" class="skill-tab" role="tab" aria-selected="false" data-skill-filter="dados">Dados &amp; BI</button>
-            <button type="button" class="skill-tab" role="tab" aria-selected="false" data-skill-filter="suporte">Suporte &amp; Git</button>
-          </div>
-        </div>
-
-        <div class="skills-grid" id="skills-grid">
-          <div class="skill-pill glass-card reveal" data-skill-group="dev dados">
-            <span class="skill-dot dot-sky" aria-hidden="true"></span>
-            <div>
-              <h3>Python</h3>
-              <p>Automação, APIs REST e tratamento de dados</p>
-            </div>
-            <span class="skill-tag mono">Dev / Dados</span>
-          </div>
-
-          <div class="skill-pill glass-card reveal" data-skill-group="dev">
-            <span class="skill-dot dot-amber" aria-hidden="true"></span>
-            <div>
-              <h3>JavaScript</h3>
-              <p>Interatividade, consumo de APIs e lógica front-end</p>
-            </div>
-            <span class="skill-tag mono">Dev</span>
-          </div>
-
-          <div class="skill-pill glass-card reveal" data-skill-group="dev">
-            <span class="skill-dot dot-indigo" aria-hidden="true"></span>
-            <div>
-              <h3>HTML5</h3>
-              <p>Marcação semântica, SEO e acessibilidade web</p>
-            </div>
-            <span class="skill-tag mono">Web/UI</span>
-          </div>
-
-          <div class="skill-pill glass-card reveal" data-skill-group="dev">
-            <span class="skill-dot dot-sky" aria-hidden="true"></span>
-            <div>
-              <h3>CSS3</h3>
-              <p>Layouts responsivos, Grid, Flexbox e design systems</p>
-            </div>
-            <span class="skill-tag mono">Web/UI</span>
-          </div>
-
-          <div class="skill-pill glass-card reveal" data-skill-group="dados">
-            <span class="skill-dot dot-amber" aria-hidden="true"></span>
-            <div>
-              <h3>Power BI</h3>
-              <p>Dashboards gerenciais, KPIs e visualização de negócios</p>
-            </div>
-            <span class="skill-tag mono">Dados/BI</span>
-          </div>
-
-          <div class="skill-pill glass-card reveal" data-skill-group="dados">
-            <span class="skill-dot dot-emerald" aria-hidden="true"></span>
-            <div>
-              <h3>Qlik</h3>
-              <p>Exploração analítica e painéis orientados a decisão</p>
-            </div>
-            <span class="skill-tag mono">Dados/BI</span>
-          </div>
-
-          <div class="skill-pill glass-card reveal" data-skill-group="dados">
-            <span class="skill-dot dot-emerald" aria-hidden="true"></span>
-            <div>
-              <h3>Excel (Intermediário)</h3>
-              <p>Fórmulas, tabelas dinâmicas, limpeza e análise de planilhas</p>
-            </div>
-            <span class="skill-tag mono">Dados/BI</span>
-          </div>
-
-          <div class="skill-pill glass-card reveal" data-skill-group="dados dev">
-            <span class="skill-dot dot-indigo" aria-hidden="true"></span>
-            <div>
-              <h3>SQL / SQLite</h3>
-              <p>Consultas relacionais, modelagem e persistência de dados</p>
-            </div>
-            <span class="skill-tag mono">Banco de Dados</span>
-          </div>
-
-          <div class="skill-pill glass-card reveal" data-skill-group="suporte dev">
-            <span class="skill-dot dot-sky" aria-hidden="true"></span>
-            <div>
-              <h3>Git / GitHub</h3>
-              <p>Versionamento, fluxo de branches e publicação no GitHub Pages</p>
-            </div>
-            <span class="skill-tag mono">Versionamento</span>
-          </div>
-
-          <div class="skill-pill glass-card reveal" data-skill-group="suporte">
-            <span class="skill-dot dot-emerald" aria-hidden="true"></span>
-            <div>
-              <h3>Suporte de TI &amp; SLA</h3>
-              <p>Atendimento técnico, triagem, priorização e gestão de chamados</p>
-            </div>
-            <span class="skill-tag mono">Suporte TI</span>
-          </div>
-        </div>
+            <ul class="tag-list" aria-label="Tecnologias utilizadas">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- About & Education Section -->
-    <section class="section" id="sobre">
+    <section class="section" id="sobre" aria-labelledby="sobre-titulo">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow mono">// SOBRE MIM</span>
-          <h2 class="section-title">Formação e foco profissional</h2>
+        <div class="section-header">
+          <h2 id="sobre-titulo">Formação e Tecnologias</h2>
         </div>
 
         <div class="about-grid">
-          <div class="about-card glass-card reveal">
-            <h3>Perfil híbrido orientado a resultado</h3>
-            <p>
-              Sou estudante do curso <strong>Técnico em Informática na Escola Técnica Pandiá Calógeras (ETPC)</strong> e tenho grande interesse em unir tecnologia, organização e resolução prática de problemas reais.
+          <div class="about-block">
+            <h3 class="block-label">Formação</h3>
+            <p class="edu-course">Técnico em Informática</p>
+            <p class="edu-school">Escola Técnica Pandiá Calógeras (ETPC)</p>
+            <p class="edu-meta">Volta Redonda, RJ</p>
+            <p class="edu-notes">
+              Base técnica em programação, desenvolvimento web, bancos de dados relacionais,
+              análise de dados e rotinas de suporte em TI.
             </p>
-            <p>
-              Ao longo dos meus estudos e projetos práticos, construí base sólida tanto em <strong>desenvolvimento web e back-end</strong> quanto em <strong>análise de dados/BI</strong> e <strong>rotinas de suporte técnico com foco em SLA</strong>. Busco uma oportunidade de estágio em TI para aprender com o time, contribuir desde o primeiro dia e evoluir continuamente.
-            </p>
-            <div class="about-tags">
-              <span>Proatividade</span>
-              <span>Documentação clara</span>
-              <span>Visão analítica</span>
-              <span>Foco no usuário</span>
-            </div>
           </div>
 
-          <div class="about-stack">
-            <div class="info-card glass-card reveal">
-              <div class="info-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                </svg>
+          <div class="about-block">
+            <h3 class="block-label">Tecnologias</h3>
+            <dl class="stack-list">
+              <div class="stack-row">
+                <dt>Desenvolvimento</dt>
+                <dd>Python, JavaScript, HTML5, CSS3, SQLite</dd>
               </div>
-              <div>
-                <span class="mono info-label">FORMAÇÃO ACADÊMICA</span>
-                <h4>Técnico em Informática</h4>
-                <p>Escola Técnica Pandiá Calógeras (ETPC)</p>
+              <div class="stack-row">
+                <dt>Dados e BI</dt>
+                <dd>Excel intermediário, Power BI, Qlik</dd>
               </div>
-            </div>
-
-            <div class="info-card glass-card reveal">
-              <div class="info-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
-                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
-                </svg>
+              <div class="stack-row">
+                <dt>Ferramentas e TI</dt>
+                <dd>Git, GitHub, VS Code, Suporte de TI / SLA</dd>
               </div>
-              <div>
-                <span class="mono info-label">OBJETIVO PROFISSIONAL</span>
-                <h4>Estágio em TI</h4>
-                <p>Desenvolvimento, Dados/BI e Suporte Técnico</p>
-              </div>
-            </div>
-
-            <div class="info-card glass-card reveal">
-              <div class="info-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 20h9"></path>
-                  <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
-                </svg>
-              </div>
-              <div>
-                <span class="mono info-label">FORMA DE TRABALHO</span>
-                <h4>Código limpo &amp; entrega consistente</h4>
-                <p>Projetos versionados no GitHub, documentados e publicados com foco em clareza.</p>
-              </div>
-            </div>
+            </dl>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact CTA Section -->
-    <section class="section" id="contato">
+    <section class="section" id="contato" aria-labelledby="contato-titulo">
       <div class="container">
-        <div class="contact-card glass-card reveal">
-          <div class="contact-copy">
-            <span class="section-eyebrow mono">// CONTATO</span>
-            <h2 class="section-title">Vamos conversar sobre uma oportunidade de estágio?</h2>
-            <p class="section-subtitle">
-              Se você procura alguém dedicado para somar em Desenvolvimento, Dados/BI ou Suporte Técnico, será um prazer trocar uma ideia.
-            </p>
-          </div>
-
-          <div class="contact-box">
-            <div class="email-chip">
-              <span class="mono" id="contact-email-text">rafel.p1515@gmail.com</span>
-              <button
-                type="button"
-                class="btn btn-primary btn-sm copy-email-trigger"
-                data-email="rafel.p1515@gmail.com"
-              >
-                Copiar
-              </button>
-            </div>
-
-            <div class="contact-links">
-              <a href="mailto:rafel.p1515@gmail.com" class="btn btn-secondary">
-                Enviar E-mail
-              </a>
-              <a
-                href="https://www.linkedin.com/in/rafael-pereira-cardoso/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-secondary"
-              >
-                Conectar no LinkedIn
-              </a>
-              <a
-                href="https://github.com/Rafel057"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-ghost"
-              >
-                Ver GitHub
-              </a>
-            </div>
-          </div>
+        <div class="section-header">
+          <h2 id="contato-titulo">Contato</h2>
         </div>
+
+        <p class="contact-text">
+          Caso queira conversar sobre oportunidades de estágio em TI ou algum projeto listado
+          acima, respondo por e-mail ou LinkedIn.
+        </p>
+
+        <ul class="contact-links">
+          <li>
+            <a
+              href="https://www.linkedin.com/in/rafael-pereira-cardoso/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/Rafel057"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="contact-copy-btn"
+              data-copy-email="rafel.p1515@gmail.com"
+              title="Copiar endereço de e-mail"
+            >
+              rafel.p1515@gmail.com
+            </button>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand-mark brand-mark-sm" aria-hidden="true">RC</span>
-        <p>
-          &copy; <span id="current-year">2026</span> <strong>Rafael Pereira Cardoso</strong>.
-          Feito com HTML5, CSS3 e JavaScript puro.
-        </p>
-      </div>
-
-      <div class="footer-links">
-        <a href="https://github.com/Rafel057" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/rafael-pereira-cardoso/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:rafel.p1515@gmail.com">E-mail</a>
-        <a href="#topo" class="back-top">Topo ↑</a>
-      </div>
+    <div class="container">
+      <p>Rafael Pereira Cardoso · Volta Redonda, RJ</p>
     </div>
   </footer>
 
-  <!-- Toast Notification -->
-  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden>
-    <span class="toast-icon" aria-hidden="true">✓</span>
-    <span class="toast-message" id="toast-message">E-mail copiado com sucesso!</span>
-  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
-  <script src="script.js" defer></script>
+  <script src="script.js"></script>
 </body>
 </html>

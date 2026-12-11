@@ -1,74 +1,56 @@
-# Portfólio & Link-in-Bio — Rafael Pereira Cardoso
+# Rafael Pereira Cardoso — Portfólio
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-0F172A?style=for-the-badge&logo=github&logoColor=white)
+Site pessoal reunindo projetos de estudo, formação técnica e informações de contato.
 
-Site oficial de **Portfólio e Link-in-Bio** de **Rafael Pereira Cardoso** — estudante de Técnico em Informática na **Escola Técnica Pandiá Calógeras (ETPC)**, focado em oportunidades de **Estágio em TI** nas áreas de **Desenvolvimento, Dados/BI e Suporte Técnico**.
+Site publicado: https://rafel057.github.io/portfolio-rafael-cardoso/
 
-🔗 **Acesse ao vivo:** [https://rafel057.github.io/portfolio-rafael-cardoso/](https://rafel057.github.io/portfolio-rafael-cardoso/)
+## Sobre o projeto
 
----
+Página estática construída com HTML5, CSS3 e JavaScript sem dependências externas ou etapas de build. O layout prioriza leitura direta, carregamento leve e suporte a tema claro (padrão) e tema escuro com preferência salva no `localStorage`.
 
-## ✨ Principais Recursos
+Funcionalidades implementadas:
+- Filtro de projetos por área (`Todos`, `Web`, `Python`, `Dados`).
+- Alternância entre modo claro e modo escuro com persistência local.
+- Cópia rápida do endereço de e-mail para a área de transferência com aviso discreto na tela.
+- Layout responsivo e acessível por teclado.
 
-- **Dark Mode refinado por padrão + Light Mode suave**, com preferência salva automaticamente no `localStorage`.
-- **Hub Link-in-Bio** com cards de acesso rápido para GitHub, LinkedIn, cópia direta de e-mail e vitrine de projetos.
-- **Portfólio interativo com filtro por categoria** (`Todos`, `Web/UI`, `IA`, `Dados/BI`, `Back-end/TI`) e contagem dinâmica.
-- **Pré-visualizações em SVG inline** para cada projeto — carregamento instantâneo e zero risco de imagens quebradas.
-- **Seção de Habilidades com abas interativas** (`Todas`, `Desenvolvimento`, `Dados & BI`, `Suporte & Git`).
-- **Botão interativo de copiar e-mail** com notificação *toast* acessível e fallback de área de transferência.
-- **Animações suaves de aparição ao rolar** usando `IntersectionObserver` (respeitando `prefers-reduced-motion`).
-- **Layout 100% responsivo** com menu hambúrguer mobile e tipografia moderna (`Plus Jakarta Sans` + `JetBrains Mono`).
+## Projetos listados
 
----
+- **HelpDesk & Agendamentos API** — Python, SQLite, REST API, JavaScript
+  - Site: https://rafel057.github.io/helpdesk-agendamentos-api/
+  - Código: https://github.com/Rafel057/helpdesk-agendamentos-api
+- **Finanças BI** — JavaScript, Chart.js, Python, CSV
+  - Site: https://rafel057.github.io/financas-bi-dashboard/
+  - Código: https://github.com/Rafel057/financas-bi-dashboard
+- **Currículo Match** — JavaScript, HTML5, CSS3
+  - Site: https://rafel057.github.io/curriculo-match-ia/
+  - Código: https://github.com/Rafel057/curriculo-match-ia
+- **PulseTech Landing** — HTML5, CSS3, JavaScript
+  - Site: https://rafel057.github.io/pulse-tech-landing/
+  - Código: https://github.com/Rafel057/pulse-tech-landing
 
-## 🚀 Projetos em Destaque
-
-| Projeto | Categorias | Tecnologias | Links |
-| :--- | :--- | :--- | :--- |
-| **Currículo Match IA** | IA · Web/UI | JavaScript, IA, Gemini API | [Demo](https://rafel057.github.io/curriculo-match-ia/) · [Código](https://github.com/Rafel057/curriculo-match-ia) |
-| **Finanças BI Dashboard** | Dados/BI · Web/UI | JavaScript, Chart.js, Python, CSV/BI | [Demo](https://rafel057.github.io/financas-bi-dashboard/) · [Código](https://github.com/Rafel057/financas-bi-dashboard) |
-| **HelpDesk & Agendamentos API** | Back-end/TI | Python, SQLite, REST API, Suporte TI | [Demo](https://rafel057.github.io/helpdesk-agendamentos-api/) · [Código](https://github.com/Rafel057/helpdesk-agendamentos-api) |
-| **PulseTech Landing Page** | Web/UI | HTML5, CSS3, JavaScript, UI/UX | [Demo](https://rafel057.github.io/pulse-tech-landing/) · [Código](https://github.com/Rafel057/pulse-tech-landing) |
-
----
-
-## 📁 Estrutura do Projeto
+## Estrutura de arquivos
 
 ```text
 portfolio-rafael-cardoso/
-├── index.html      # Estrutura semântica, hero, link-in-bio, projetos, habilidades e contato
-├── styles.css      # Design system, temas claro/escuro, mesh gradient e responsividade
-├── script.js       # Tema persistente, filtros interativos, toast, menu mobile e scroll reveal
-├── .gitignore      # Regras de arquivos ignorados pelo Git
-└── README.md       # Documentação do repositório
+├── index.html   # Marcação semântica das seções
+├── styles.css   # Estilos, variáveis de tema claro/escuro e responsividade
+├── script.js    # Controle de tema, filtros de projetos e cópia de e-mail
+└── README.md    # Documentação do repositório
 ```
 
----
+## Como rodar localmente
 
-## 🛠️ Como Executar Localmente
+Clone o repositório e abra `index.html` diretamente no navegador, ou inicie um servidor estático local:
 
-O projeto utiliza apenas **HTML5, CSS3 e JavaScript puro**, sem necessidade de build ou instalação de dependências:
+```bash
+git clone https://github.com/Rafel057/portfolio-rafael-cardoso.git
+cd portfolio-rafael-cardoso
+python -m http.server 8000
+```
 
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/Rafel057/portfolio-rafael-cardoso.git
-   ```
-2. Acesse a pasta do projeto:
-   ```bash
-   cd portfolio-rafael-cardoso
-   ```
-3. Abra o arquivo `index.html` diretamente no navegador **ou** suba um servidor local simples:
-   ```bash
-   npx serve .
-   ```
+## Contato
 
----
-
-## 📬 Contato
-
-- **GitHub:** [github.com/Rafel057](https://github.com/Rafel057)
-- **LinkedIn:** [linkedin.com/in/rafael-pereira-cardoso](https://www.linkedin.com/in/rafael-pereira-cardoso/)
-- **E-mail:** `rafel.p1515@gmail.com`
+- GitHub: https://github.com/Rafel057
+- LinkedIn: https://www.linkedin.com/in/rafael-pereira-cardoso/
+- E-mail: rafel.p1515@gmail.com
