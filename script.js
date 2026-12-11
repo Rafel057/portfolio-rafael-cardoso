@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var THEME_KEY = 'rpc-theme';
+  var THEME_KEY = 'rpc-theme-v2';
   var root = document.documentElement;
   var themeToggle = document.getElementById('theme-toggle');
   var filterButtons = document.querySelectorAll('.filter-btn');
@@ -32,7 +32,7 @@
   function initTheme() {
     var current = root.getAttribute('data-theme');
     if (current !== 'dark' && current !== 'light') {
-      current = 'light';
+      current = 'dark';
     }
     applyTheme(current);
 
