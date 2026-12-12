@@ -17,6 +17,7 @@ Funcionalidades implementadas:
 ## Projetos listados
 
 - **KardexHub** — C# / .NET 10, SQL Server, Dapper, React, TypeScript, NF-e/NFC-e/NFS-e, OFX
+  - Site (Demo estática; SQL Server e API .NET locais): https://rafel057.github.io/kardex-hub/
   - Código: https://github.com/Rafel057/kardex-hub
 - **HelpDesk & Agendamentos API** — Python, SQLite, REST API, JavaScript
   - Site: https://rafel057.github.io/helpdesk-agendamentos-api/
