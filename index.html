@@ -6,7 +6,7 @@
   <title>Rafael Pereira Cardoso — Técnico em Informática</title>
   <meta
     name="description"
-    content="Portfólio de Rafael Pereira Cardoso, estudante de Técnico em Informática na ETPC em Volta Redonda, RJ. Desenvolvimento web, Python e análise de dados."
+    content="Portfólio de Rafael Pereira Cardoso, estudante de Técnico em Informática na ETPC em Volta Redonda, RJ. Desenvolvimento web, C#/.NET, SQL Server, Python e análise de dados."
   />
   <meta name="author" content="Rafael Pereira Cardoso" />
   <meta property="og:type" content="website" />
@@ -109,7 +109,8 @@
         <p class="hero-subtitle">Técnico em Informática na ETPC · Volta Redonda, RJ</p>
         <p class="hero-intro">
           Estudante de Técnico em Informática na Escola Técnica Pandiá Calógeras. Desenvolvo
-          interfaces web, scripts e APIs em Python e painéis de análise de dados. Atualmente em
+          aplicações web (React, TypeScript, HTML/CSS/JS), APIs e sistemas em C#/.NET e Python,
+          bancos relacionais (SQL Server e SQLite) e painéis de análise de dados. Atualmente em
           busca de estágio em TI (desenvolvimento, dados ou suporte).
         </p>
 
@@ -147,12 +148,15 @@
         <div class="section-header">
           <div class="section-title-group">
             <h2 id="projetos-titulo">Projetos</h2>
-            <span class="section-count" id="projects-count" aria-live="polite">6 projetos</span>
+            <span class="section-count" id="projects-count" aria-live="polite">7 projetos</span>
           </div>
 
           <div class="filter-bar" role="group" aria-label="Filtrar projetos por área">
             <button type="button" class="filter-btn is-active" data-filter="todos" aria-pressed="true">
               Todos
+            </button>
+            <button type="button" class="filter-btn" data-filter="dotnet" aria-pressed="false">
+              C# / .NET
             </button>
             <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
               Web
@@ -167,6 +171,35 @@
         </div>
 
         <ul class="project-list" id="project-list">
+          <li class="project-card" data-categories="dotnet web dados">
+            <div class="project-head">
+              <h3>KardexHub — Retaguarda Comercial, Motor Fiscal e Sync</h3>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Rafel057/kardex-hub"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Código <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              Hub web de retaguarda para varejo em .NET 10, SQL Server (EF Core + Dapper) e React
+              TypeScript: catálogo indexado com saneamento fiscal, motor NF-e/NFC-e/NFS-e Nacional
+              com Reforma Tributária (IBS/CBS/IS), sincronização offline-first (Outbox), conciliação
+              OFX, boleto FEBRABAN/Pix e DRE real.
+            </p>
+            <ul class="tag-list" aria-label="Tecnologias utilizadas">
+              <li>C# / .NET 10</li>
+              <li>SQL Server</li>
+              <li>Dapper</li>
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>NF-e / OFX</li>
+            </ul>
+          </li>
+
           <li class="project-card" data-categories="python">
             <div class="project-head">
               <h3>HelpDesk &amp; Agendamentos API</h3>
@@ -383,7 +416,7 @@
             <dl class="stack-list">
               <div class="stack-row">
                 <dt>Desenvolvimento</dt>
-                <dd>Python, JavaScript, HTML5, CSS3, SQLite</dd>
+                <dd>C# / .NET, React, TypeScript, SQL Server, Python, JavaScript, HTML5, CSS3, SQLite</dd>
               </div>
               <div class="stack-row">
                 <dt>Dados e BI</dt>

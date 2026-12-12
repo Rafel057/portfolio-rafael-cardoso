@@ -9,13 +9,15 @@ Site publicado: https://rafel057.github.io/portfolio-rafael-cardoso/
 Página estática construída com HTML5, CSS3 e JavaScript sem dependências externas ou etapas de build. O layout prioriza leitura direta, carregamento leve e suporte a tema claro (padrão) e tema escuro com preferência salva no `localStorage`.
 
 Funcionalidades implementadas:
-- Filtro de projetos por área (`Todos`, `Web`, `Python`, `Dados`).
+- Filtro de projetos por área (`Todos`, `C# / .NET`, `Web`, `Python`, `Dados`).
 - Alternância entre modo claro e modo escuro com persistência local.
 - Cópia rápida do endereço de e-mail para a área de transferência com aviso discreto na tela.
 - Layout responsivo e acessível por teclado.
 
 ## Projetos listados
 
+- **KardexHub** — C# / .NET 10, SQL Server, Dapper, React, TypeScript, NF-e/NFC-e/NFS-e, OFX
+  - Código: https://github.com/Rafel057/kardex-hub
 - **HelpDesk & Agendamentos API** — Python, SQLite, REST API, JavaScript
   - Site: https://rafel057.github.io/helpdesk-agendamentos-api/
   - Código: https://github.com/Rafel057/helpdesk-agendamentos-api
